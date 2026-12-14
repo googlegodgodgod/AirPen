@@ -1,0 +1,8 @@
+numpy==1.26.4
+Pillow==10.4.0
+mediapipe==0.10.21
+opencv-contrib-python==4.10.0.84
+torch==2.6.0
+transformers==4.49.0
+sentencepiece==0.2.0
+protobuf>=4.25.3,<5
