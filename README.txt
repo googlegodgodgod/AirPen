@@ -1,4 +1,4 @@
-空中翻译笔｜英文单词版
+AIRPEN
 Windows：完整解压到可写目录后双击 start.bat。脚本优先复用项目的 .venv，其次用项目内的 .airpen-python311 创建 .venv。若只有自己的 Python 3.11 环境，可先激活该环境，再从同一个终端运行 start.bat。首次安装依赖需要联网，可能耗时数分钟。
 其他系统：Python 3.11（含 Tk），在项目目录运行 python -m pip install -r requirements.txt，再运行 python app.py。
 逐字母书写｜每次写一个英文字母，点击「追加字母」自动清空画布，然后继续写。字母会追加到英文栏，合并大小写并输出小写。
