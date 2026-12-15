@@ -1,0 +1,7 @@
+/.venv/
+/.airpen-python311/
+/.airpen-conda-cache/
+/.airpen-pinch.json
+/.airpen-crnn-pinch.json
+__pycache__/
+*.py[cod]
